@@ -36,8 +36,12 @@ public class Word implements Comparable<Word> {
    */
   @Override
   public int compareTo(Word other) {
-    // TODO: String has a .length() method. The difference of the two lengths is
-    //       already negative / zero / positive in the right cases.
-    return 0;
+    if (other.getText().length() == text.length()){
+      return 0;
+    }else if (other.getText().length() < text.length()){
+      return 1;
+    } else{
+      return -1;
+    }
   }
 }
